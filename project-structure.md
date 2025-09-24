@@ -1,28 +1,18 @@
-Folder and file structure of EnviroonmentTest
+# Project Structure
 
-Root Directory
+## Folder Organization
+- `src/components/` - Reusable UI components
+- `src/screens/` - Screen components
+- `src/services/` - API and configuration services
+- `src/utils/` - Utility functions
+- `src/constants/` - App constants
 
-.estlintric.js 
-.gitnore
-.prettierrc.js
-.Watchmanconfig
-.app.json
-App.tsk - Main component
-babel.config.js
-Gemfile
-Gemfile.lock
-index.js - Entry point for application
-jest.config.js
-metro.config.js
-pakage-lock.json
-pakage.json -  Script and dependices 
-README.md    - documentions
-tsconfig.json
+## Development Scripts
+- `npm run dev:android` - Start development for Android
+- `npm run lint` - Check code quality
+- `npm run format` - Format code
 
+## Environment Configuration
+- Development: `.env.development`
+- Production: `.env.production`
 
-Folders
->_tests_>
-> .bundle.
-> android. - Files for android
->ios.  - files for ios
-> node_modules
